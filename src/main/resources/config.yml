@@ -1,0 +1,64 @@
+settings:
+  auto-start: true
+  interval-minutes: 45
+  first-start-delay-seconds: 120
+  event-duration-seconds: 180
+  announce-countdown-seconds: 10
+  max-participants: 100
+  random-events: true
+  prevent-overlap: true
+  reward:
+    enabled: true
+    type: vanilla
+    commands:
+      - "give %player% emerald 3"
+      - "xp add %player% 25 points"
+  # Для интеграции с Vault/PlayerPoints можно заменить reward.commands
+  # на собственный обработчик после подключения соответствующего API.
+messages:
+  prefix: "<gradient:#8be9fd:#c4a7ff><bold>ASURAEVENTS</bold></gradient> <dark_gray>»</dark_gray> "
+  started: "<aqua>Событие <white>%event%</white> началось! Используй <yellow>/ae join</yellow>."
+  ended: "<gray>Событие <white>%event%</white> завершено."
+  joined: "<green>Ты участвуешь в событии <white>%event%</white>."
+  already-joined: "<yellow>Ты уже участвуешь."
+  not-running: "<red>Сейчас нет активного события."
+  full: "<red>Событие заполнено."
+  admin-only: "<red>Недостаточно прав."
+  unknown-event: "<red>Неизвестное событие. Используй /ae list."
+  usage: "<gray>/ae, /ae list, /ae start <id>, /ae stop, /ae join, /ae reload, /ae info"
+events:
+  mob_hunt: {enabled: true, weight: 5, goal: 10, duration: 180, reward: true}
+  gold_rush: {enabled: true, weight: 5, goal: 16, duration: 180, reward: true}
+  treasure_chest: {enabled: true, weight: 4, goal: 1, duration: 180, reward: true}
+  snow_rain: {enabled: true, weight: 3, goal: 1, duration: 120, reward: true}
+  xp_rain: {enabled: true, weight: 3, goal: 15, duration: 120, reward: true}
+  head_hunt: {enabled: true, weight: 4, goal: 5, duration: 180, reward: true}
+  parkour: {enabled: true, weight: 3, goal: 1, duration: 180, reward: true}
+  resource_rush: {enabled: true, weight: 5, goal: 32, duration: 180, reward: true}
+  zombie_slayer: {enabled: true, weight: 5, goal: 15, duration: 180, reward: true}
+  lucky_block: {enabled: true, weight: 3, goal: 1, duration: 120, reward: true}
+  battle_royale: {enabled: true, weight: 2, goal: 1, duration: 240, reward: true}
+  meteor_shower: {enabled: true, weight: 2, goal: 1, duration: 180, reward: true}
+  point_capture: {enabled: true, weight: 3, goal: 60, duration: 240, reward: true}
+  enderman_hunt: {enabled: true, weight: 3, goal: 10, duration: 180, reward: true}
+  treasure_vault: {enabled: true, weight: 2, goal: 1, duration: 180, reward: true}
+  archer_duel: {enabled: true, weight: 3, goal: 3, duration: 180, reward: true}
+  pvp_arena: {enabled: true, weight: 3, goal: 3, duration: 180, reward: true}
+  witch_hunt: {enabled: true, weight: 3, goal: 5, duration: 180, reward: true}
+  survival_trial: {enabled: true, weight: 2, goal: 120, duration: 180, reward: true}
+  ice_arena: {enabled: true, weight: 3, goal: 3, duration: 180, reward: true}
+  meteor_impact: {enabled: true, weight: 2, goal: 1, duration: 240, reward: true}
+  monster_invasion: {enabled: true, weight: 2, goal: 30, duration: 240, reward: true}
+  iron_golem_boss: {enabled: true, weight: 1, goal: 1, duration: 300, reward: true}
+  wither_boss: {enabled: true, weight: 1, goal: 1, duration: 300, reward: true}
+  elder_guardian: {enabled: true, weight: 1, goal: 1, duration: 300, reward: true}
+  fortress_capture: {enabled: true, weight: 1, goal: 90, duration: 300, reward: true}
+  royal_hunt: {enabled: true, weight: 1, goal: 20, duration: 300, reward: true}
+  treasure_maze: {enabled: true, weight: 1, goal: 1, duration: 300, reward: true}
+  clan_war: {enabled: true, weight: 1, goal: 10, duration: 300, reward: true}
+  diamond_rush: {enabled: true, weight: 2, goal: 12, duration: 240, reward: true}
+  ancient_dragon: {enabled: true, weight: 1, goal: 1, duration: 360, reward: true}
+  apocalypse: {enabled: true, weight: 1, goal: 40, duration: 360, reward: true}
+  clan_warfare: {enabled: true, weight: 1, goal: 15, duration: 360, reward: true}
+  ancient_invasion: {enabled: true, weight: 1, goal: 50, duration: 360, reward: true}
+  artifact_battle: {enabled: true, weight: 1, goal: 1, duration: 360, reward: true}

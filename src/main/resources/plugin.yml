@@ -1,0 +1,15 @@
+name: AsuraEvents
+version: 1.0.0
+main: ru.asuramine.asuraevents.AsuraEvents
+api-version: '1.21'
+authors: [AsuraMine]
+softdepend: [Vault, PlayerPoints, PlaceholderAPI]
+commands:
+  ae:
+    description: Управление событиями AsuraEvents
+    usage: /ae
+permissions:
+  asuraevents.admin:
+    default: op
+  asuraevents参加:
+    default: true
